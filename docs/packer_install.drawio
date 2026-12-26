@@ -1,0 +1,108 @@
+<mxfile>
+  <diagram name="ページ-1" id="SWUqyVvy0cWnwH8ZISCx">
+    <mxGraphModel dx="1733" dy="1672" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;dashed=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="520" width="1480" x="40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="326" width="470" x="1001" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="326" width="470" x="459" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-12" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="cU6-rQTwwSZp7hGpxSZH-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="pack install &quot;アプリ・パッケージ名&quot;" vertex="1">
+          <mxGeometry height="60" width="250" x="289" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-8" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="cU6-rQTwwSZp7hGpxSZH-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-16" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="cU6-rQTwwSZp7hGpxSZH-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-24" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="cU6-rQTwwSZp7hGpxSZH-29">
+          <mxGeometry relative="1" x="-0.1832" as="geometry">
+            <mxPoint x="1190" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-3" parent="1" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;aspect=fixed;perimeter=ellipsePerimeter;" value="OS判定" vertex="1">
+          <mxGeometry height="90" width="90" x="369" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-6" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="cU6-rQTwwSZp7hGpxSZH-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-4" parent="1" style="whiteSpace=wrap;html=1;" value="winget search &quot;アプリ・パッケージ名&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="winget install --id &amp;lt;ID&amp;gt; -e" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="一致するパッケージ" vertex="1">
+          <mxGeometry height="30" width="150" x="190" y="612" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="326" width="280" x="70" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="Windows" vertex="1">
+          <mxGeometry height="30" width="90" x="70" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="brew install --cask &amp;lt;アプリ・パッケージ名&amp;gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-17" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="cU6-rQTwwSZp7hGpxSZH-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-19" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="cU6-rQTwwSZp7hGpxSZH-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="GUI・フォント判定" vertex="1">
+          <mxGeometry height="80" width="80" x="640" y="504" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="brew install &amp;lt;アプリ・パッケージ名&amp;gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="560" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="720" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="MacOS" vertex="1">
+          <mxGeometry height="30" width="99" x="440" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="flatpak install &amp;lt;アプリ・パッケージ名&amp;gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1036" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-27" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="cU6-rQTwwSZp7hGpxSZH-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-28" edge="1" parent="1" source="cU6-rQTwwSZp7hGpxSZH-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="cU6-rQTwwSZp7hGpxSZH-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-29" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="GUI・フォント判定" vertex="1">
+          <mxGeometry height="80" width="80" x="1196" y="504" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="brew install &amp;lt;アプリ・パッケージ名&amp;gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1326" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="1116" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="1276" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="Linux" vertex="1">
+          <mxGeometry height="30" width="60" x="1001" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="cU6-rQTwwSZp7hGpxSZH-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="Packer内部" vertex="1">
+          <mxGeometry height="30" width="99" x="110" y="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
